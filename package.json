@@ -18,7 +18,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/featherstar-app/n8n-nodes-featherstar.git"
+		"url": "git+https://github.com/featherstar-app/n8n-nodes-featherstar.git"
 	},
 	"bugs": {
 		"url": "https://github.com/featherstar-app/n8n-nodes-featherstar/issues"
@@ -56,5 +56,8 @@
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
+	},
+	"publishConfig": {
+		"access": "public"
 	}
 }
