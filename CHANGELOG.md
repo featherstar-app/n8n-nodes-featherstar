@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- Published from GitHub Actions with an npm provenance statement. The nodes work as in 0.1.0.
+- The package is marked public for npm (publishConfig).
+- A test of the New Review trigger used a fixed date and failed once that date was more than three days old; it now uses dates relative to the test run.
+
 ## 0.1.0
 
 - First release.

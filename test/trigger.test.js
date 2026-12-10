@@ -33,8 +33,9 @@ describe('Featherstar Trigger: New Review', () => {
 	it('starts the workflow once per new review, oldest first', async () => {
 		const t = makeTrigger(params);
 		await t.poll({ 'GET /api/v1/reviews': reviews(all) });
-		const a = fresh('new-a', '2026-12-07T08:00:00Z');
-		const b = fresh('new-b', '2026-12-07T09:00:00Z');
+		// Created after the first check started (dates relative to now: a fixed date drops out of the late window in time).
+		const a = fresh('new-a', new Date(Date.now() + 60 * 60 * 1000).toISOString());
+		const b = fresh('new-b', new Date(Date.now() + 2 * 60 * 60 * 1000).toISOString());
 		const { result } = await t.poll({ 'GET /api/v1/reviews': reviews([b, a, ...all]) });
 		assert.deepEqual(result[0].map((i) => i.json.id), ['new-a', 'new-b']);
 		assert.equal(result[0][0].json.location, LOC);
