@@ -1,0 +1,41 @@
+{
+	"location": "accounts/100000000000000000001/locations/200000000000000000001",
+	"average_rating": 4.6,
+	"total_reviews": 128,
+	"matched": 3,
+	"reviews": [
+		{
+			"id": "AbFvOqm3demo0003",
+			"author": "Anna K.",
+			"stars": 2,
+			"text": "The coffee was cold and we waited 40 minutes.",
+			"created": "2026-12-05T18:20:00Z",
+			"reply": null,
+			"reply_state": null,
+			"reply_rejected_reason": null,
+			"reply_updated": null
+		},
+		{
+			"id": "AbFvOqm3demo0002",
+			"author": "Ben T.",
+			"stars": 5,
+			"text": "Lovely brunch and friendly staff.",
+			"created": "2026-12-02T10:05:00Z",
+			"reply": "Thank you, Ben!",
+			"reply_state": "rejected",
+			"reply_rejected_reason": "Contains a link",
+			"reply_updated": "2026-12-02T12:00:00Z"
+		},
+		{
+			"id": "AbFvOqm3demo0001",
+			"author": "Anonymous Google user",
+			"stars": 4,
+			"text": null,
+			"created": "2026-11-20T09:14:00Z",
+			"reply": "Thanks for visiting Juniper Bistro.",
+			"reply_state": "published",
+			"reply_rejected_reason": null,
+			"reply_updated": "2026-11-20T12:02:00Z"
+		}
+	]
+}

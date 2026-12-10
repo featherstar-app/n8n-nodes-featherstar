@@ -1,0 +1,24 @@
+{
+	"widgets": [
+		{
+			"widget_id": "w_demo0001",
+			"public_id": "pub_demo0001",
+			"location_title": "Juniper Bistro",
+			"status": "active",
+			"config": { "layout": "carousel" },
+			"last_update": "2026-12-07T03:00:00.000Z",
+			"snapshot_url": "https://cdn.example.com/s/pub_demo0001.json",
+			"embed": "<div data-featherstar=\"pub_demo0001\"></div>\n<script src=\"https://cdn.example.com/widget/v1.js\" async></script>"
+		},
+		{
+			"widget_id": "w_demo0002",
+			"public_id": "pub_demo0002",
+			"location_title": "Juniper Bistro Riverside",
+			"status": "paused",
+			"config": {},
+			"last_update": null,
+			"snapshot_url": "https://cdn.example.com/s/pub_demo0002.json",
+			"embed": "<div data-featherstar=\"pub_demo0002\"></div>\n<script src=\"https://cdn.example.com/widget/v1.js\" async></script>"
+		}
+	]
+}

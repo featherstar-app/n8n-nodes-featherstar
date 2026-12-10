@@ -1,0 +1,18 @@
+{
+	"links": [
+		{
+			"id": "src_demo0001",
+			"title": "Juniper Bistro",
+			"source": "google",
+			"review_url": "https://search.google.com/local/writereview?placeid=ChIJdemo0001",
+			"client": null
+		},
+		{
+			"id": "src_demo0002",
+			"title": "Juniper Bistro Riverside",
+			"source": "google",
+			"review_url": "https://search.google.com/local/writereview?placeid=ChIJdemo0002",
+			"client": "Example Agency Client"
+		}
+	]
+}

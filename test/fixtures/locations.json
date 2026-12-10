@@ -1,0 +1,18 @@
+{
+	"locations": [
+		{
+			"location": "accounts/100000000000000000001/locations/200000000000000000001",
+			"title": "Juniper Bistro",
+			"maps_url": "https://maps.google.com/?cid=1000000000000000001",
+			"review_url": "https://search.google.com/local/writereview?placeid=ChIJdemo0001",
+			"client": null
+		},
+		{
+			"location": "client:cc_demo01/accounts/100000000000000000002/locations/200000000000000000002",
+			"title": "Juniper Bistro Riverside",
+			"maps_url": "https://maps.google.com/?cid=1000000000000000002",
+			"review_url": "https://search.google.com/local/writereview?placeid=ChIJdemo0002",
+			"client": "Example Agency Client"
+		}
+	]
+}

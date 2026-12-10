@@ -1,0 +1,11 @@
+{
+	"link_id": "src_demo0001",
+	"location": "Juniper Bistro",
+	"language": "en",
+	"subject": "How was your visit to Juniper Bistro?",
+	"text": "Hi Anna,\n\nThanks for visiting us. We'd love to hear what you think – a short review helps others decide:\nhttps://search.google.com/local/writereview?placeid=ChIJdemo0001\n\nThank you!\nJuniper Bistro",
+	"html": "<p>Hi Anna,</p>\n<p>Thanks for visiting us. We'd love to hear what you think – a short review helps others decide:<br><a href=\"https://search.google.com/local/writereview?placeid=ChIJdemo0001\">https://search.google.com/local/writereview?placeid=ChIJdemo0001</a></p>\n<p>Thank you!<br>Juniper Bistro</p>",
+	"sms": "Thanks for visiting! If you have a minute, tell us what you think: https://search.google.com/local/writereview?placeid=ChIJdemo0001 – Juniper Bistro",
+	"review_url": "https://search.google.com/local/writereview?placeid=ChIJdemo0001",
+	"business_name": "Juniper Bistro"
+}
