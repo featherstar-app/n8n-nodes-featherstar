@@ -27,7 +27,7 @@ export class FeatherstarOAuth2Api implements ICredentialType {
 			displayName: 'Server URL',
 			name: 'serverUrl',
 			type: 'hidden',
-			default: 'https://app.featherstar.app',
+			default: 'https://admin.featherstar.app',
 		},
 		{
 			displayName: 'Grant Type',
@@ -45,14 +45,14 @@ export class FeatherstarOAuth2Api implements ICredentialType {
 			displayName: 'Authorization URL',
 			name: 'authUrl',
 			type: 'hidden',
-			default: 'https://app.featherstar.app/authorize',
+			default: 'https://admin.featherstar.app/authorize',
 			required: true,
 		},
 		{
 			displayName: 'Access Token URL',
 			name: 'accessTokenUrl',
 			type: 'hidden',
-			default: 'https://app.featherstar.app/oauth/token',
+			default: 'https://admin.featherstar.app/oauth/token',
 			required: true,
 		},
 		{

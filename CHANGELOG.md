@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Connecting failed with "Account connection failed" on n8n: the credential signed in through app.featherstar.app, but Featherstar finishes the sign-in on admin.featherstar.app, so n8n saw a different issuer and rejected the answer. The credential now uses https://admin.featherstar.app for discovery, sign-in and tokens.
+
 ## 0.1.1
 
 - Published from GitHub Actions with an npm provenance statement. The nodes work as in 0.1.0.

@@ -14,7 +14,7 @@ npm run build
 npm test        # builds, then runs test/*.test.js with Node's test runner (no network, no extra dependency)
 ```
 
-The nodes call `https://admin.featherstar.app` with an OAuth2 access token from `https://app.featherstar.app`. Review Link and Review Request work with any Featherstar account; the other operations and the trigger need Pro. With `npm run dev` (n8n on localhost, 2.49.0 or later) the Automatic mode registers a client for `http://localhost:5678/rest/oauth2-credential/callback`.
+The nodes call `https://admin.featherstar.app` with an OAuth2 access token from the same host. Review Link and Review Request work with any Featherstar account; the other operations and the trigger need Pro. With `npm run dev` (n8n on localhost, 2.49.0 or later) the Automatic mode registers a client for `http://localhost:5678/rest/oauth2-credential/callback`.
 
 ## Release
 

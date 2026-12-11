@@ -1,7 +1,7 @@
 import { NodeApiError, type INode, type JsonObject } from 'n8n-workflow';
 
 /** Where the user picks plans and manages connected apps. */
-export const DASHBOARD_URL = 'https://app.featherstar.app';
+export const DASHBOARD_URL = 'https://admin.featherstar.app';
 
 const RECONNECT =
 	"Open the 'Featherstar OAuth2 API' credential and click 'Connect my account' again.";

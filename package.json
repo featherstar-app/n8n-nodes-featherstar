@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-featherstar",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "n8n nodes for Featherstar: get new Google reviews, post owner replies, send customers your Google review link, and read review statistics.",
 	"license": "MIT",
 	"homepage": "https://featherstar.app",

@@ -13,7 +13,7 @@ describe('Featherstar OAuth2 API credential', () => {
 	it('extends n8n OAuth2 and can register its client automatically', () => {
 		assert.deepEqual(c.extends, ['oAuth2Api']);
 		assert.equal(c.dynamicClientRegistration, true);
-		assert.equal(value('serverUrl'), 'https://app.featherstar.app');
+		assert.equal(value('serverUrl'), 'https://admin.featherstar.app');
 	});
 
 	it('uses the authorization code grant with PKCE', () => {
@@ -22,8 +22,8 @@ describe('Featherstar OAuth2 API credential', () => {
 	});
 
 	it('uses the same endpoints and scopes as the Zapier app', () => {
-		assert.equal(value('authUrl'), 'https://app.featherstar.app/authorize');
-		assert.equal(value('accessTokenUrl'), 'https://app.featherstar.app/oauth/token');
+		assert.equal(value('authUrl'), 'https://admin.featherstar.app/authorize');
+		assert.equal(value('accessTokenUrl'), 'https://admin.featherstar.app/oauth/token');
 		assert.equal(value('scope'), 'featherstar:read featherstar:write');
 	});
 

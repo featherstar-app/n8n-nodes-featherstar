@@ -35,7 +35,7 @@ n8n versions before 2.49.0 do not have Automatic mode. You can also switch to **
 2. Register a client with that URL:
 
    ```sh
-   curl -X POST https://app.featherstar.app/oauth/register \
+   curl -X POST https://admin.featherstar.app/oauth/register \
      -H 'content-type: application/json' \
      -d '{"client_name":"n8n","redirect_uris":["https://n8n.example.com/rest/oauth2-credential/callback"],"token_endpoint_auth_method":"client_secret_basic","grant_types":["authorization_code","refresh_token"],"response_types":["code"]}'
    ```
