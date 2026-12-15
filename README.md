@@ -13,7 +13,9 @@ n8n community nodes for [Featherstar](https://featherstar.app), the Google revie
 
 ## Installation
 
-Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation and install `n8n-nodes-featherstar`.
+n8n has verified this node. On n8n Cloud there is nothing to install: search for **Featherstar** in the nodes panel and drag it into your workflow.
+
+On self-hosted n8n, follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation and install `n8n-nodes-featherstar`.
 
 ## Credentials
 
